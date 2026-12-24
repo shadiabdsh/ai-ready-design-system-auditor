@@ -1,0 +1,677 @@
+{
+  "name": "clarity",
+  "scope": "partial",
+  "version": "0.4-candidate",
+  "manifest": {
+    "status": "not-supplied"
+  },
+  "files": 74,
+  "skipped": 1,
+  "counts": {
+    "pass": 6,
+    "gap": 0,
+    "unknown": 10
+  },
+  "layers": [
+    {
+      "layer": "Define",
+      "checks": [
+        {
+          "id": "D1",
+          "layer": "Define",
+          "title": "Machine-readable token inventory",
+          "status": "pass",
+          "detail": "1610 token declarations parsed; 248 semantic-name candidates; 1181 alias candidates. Naming semantics still need review.",
+          "evidence": [
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 12,
+              "excerpt": "$clr-btn-vertical-margin: var(--clr-btn-vertical-margin) !default"
+            },
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 17,
+              "excerpt": "$clr-btn-horizontal-margin: var(--clr-btn-horizontal-margin) !default"
+            },
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 21,
+              "excerpt": "$clr-btn-horizontal-padding: var(--clr-btn-horizontal-padding) !default"
+            },
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 22,
+              "excerpt": "$clr-btn-vertical-padding: var(--clr-btn-vertical-padding) !default"
+            },
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 23,
+              "excerpt": "$clr-btn-padding: var(--clr-btn-padding) !default"
+            },
+            {
+              "path": "projects/angular/button/_variables.buttons.scss",
+              "line": 24,
+              "excerpt": "$clr-btn-gap: var(--clr-btn-gap) !default"
+            }
+          ],
+          "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+        },
+        {
+          "id": "D2",
+          "layer": "Define",
+          "title": "Discoverable implementation components",
+          "status": "pass",
+          "detail": "Component export patterns found in 8 source file(s); not a complete API inventory.",
+          "evidence": [
+            {
+              "path": ".storybook/stories/components/button/button-group.storybook.component.ts",
+              "line": 71,
+              "excerpt": "export class ButtonGroupStorybookComponent"
+            },
+            {
+              "path": ".storybook/stories/components/button/button.storybook.component.ts",
+              "line": 170,
+              "excerpt": "export class ButtonStorybookComponent"
+            },
+            {
+              "path": ".storybook/stories/components/forms/input/column-width.storybook.component.ts",
+              "line": 111,
+              "excerpt": "export class FormsStoryComponent"
+            },
+            {
+              "path": ".storybook/stories/components/forms/input/group.storybook.component.ts",
+              "line": 69,
+              "excerpt": "export class FormsStoryComponent"
+            },
+            {
+              "path": ".storybook/stories/components/forms/input/states-components.storybook.component.ts",
+              "line": 175,
+              "excerpt": "export class FormsStoryComponent"
+            },
+            {
+              "path": "projects/angular/button/button-group/button-group.module.ts",
+              "line": 16,
+              "excerpt": "export const CLR_BUTTON_GROUP_DIRECTIVES"
+            },
+            {
+              "path": "projects/angular/button/button-group/button-group.ts",
+              "line": 52,
+              "excerpt": "export class ClrButtonGroup"
+            },
+            {
+              "path": "projects/angular/button/button-group/button.ts",
+              "line": 46,
+              "excerpt": "export class ClrButton"
+            }
+          ],
+          "action": "Use stable named exports and document the public component API."
+        },
+        {
+          "id": "D3",
+          "layer": "Define",
+          "title": "Explicit variants and states",
+          "status": "pass",
+          "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+          "evidence": [
+            {
+              "path": ".storybook/stories/components/button/button-group.storybook.component.ts",
+              "line": 83,
+              "excerpt": "loading ="
+            },
+            {
+              "path": ".storybook/stories/components/button/button.storybook.component.ts",
+              "line": 180,
+              "excerpt": "disabled ="
+            },
+            {
+              "path": ".storybook/stories/components/forms/input/states-components.storybook.component.ts",
+              "line": 83,
+              "excerpt": "size="
+            },
+            {
+              "path": "projects/angular/button/button-group/button.ts",
+              "line": 144,
+              "excerpt": "loading ="
+            },
+            {
+              "path": "projects/angular/button/button-loading/loading-button.ts",
+              "line": 91,
+              "excerpt": "disabled:"
+            },
+            {
+              "path": ".storybook/stories/components/button/button-group.stories.ts",
+              "line": 35,
+              "excerpt": "argTypes:"
+            },
+            {
+              "path": ".storybook/stories/components/button/button.stories.ts",
+              "line": 36,
+              "excerpt": "argTypes:"
+            },
+            {
+              "path": ".storybook/stories/components/button/buttons-loading.stories.ts",
+              "line": 36,
+              "excerpt": "argTypes:"
+            }
+          ],
+          "action": "Document approved states, allowed variants and incompatible combinations."
+        },
+        {
+          "id": "D4",
+          "layer": "Define",
+          "title": "Usage guidance beyond appearance",
+          "status": "pass",
+          "detail": "Usage-intent language appears in documentation; its authority and completeness are not verified.",
+          "evidence": [
+            {
+              "path": "projects/angular/button/GUIDE.md",
+              "line": 28,
+              "excerpt": "use a real `<button>` (or `<a class=\"btn\">` for"
+            },
+            {
+              "path": "projects/angular/button/button-group/GUIDE.md",
+              "line": 53,
+              "excerpt": "Use a flat group (`btn-link`) for"
+            }
+          ],
+          "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+        },
+        {
+          "id": "D5",
+          "layer": "Define",
+          "title": "Component contract coverage",
+          "status": "unknown",
+          "detail": "No declared component contract inventory; section coverage cannot be assessed.",
+          "evidence": [],
+          "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+        }
+      ],
+      "pass": 4,
+      "gap": 0,
+      "unknown": 1
+    },
+    {
+      "layer": "Map",
+      "checks": [
+        {
+          "id": "M1",
+          "layer": "Map",
+          "title": "Source-to-Storybook relationship",
+          "status": "pass",
+          "detail": "2 story file(s) share a component filename with source. This is a naming match, not runtime resolution.",
+          "evidence": [
+            {
+              "path": ".storybook/stories/components/button/button-group.stories.ts",
+              "line": 8,
+              "excerpt": "import { ClrButtonGroup, ClrButtonGroupModule } from '@clr/angular/button';"
+            },
+            {
+              "path": ".storybook/stories/components/button/button.stories.ts",
+              "line": 9,
+              "excerpt": "import { ClrButton } from '@clr/angular/button';"
+            }
+          ],
+          "action": "Provide explicit story IDs and source references."
+        },
+        {
+          "id": "M2",
+          "layer": "Map",
+          "title": "Design-to-code mapping",
+          "status": "unknown",
+          "detail": "No explicit supported design mapping found in the supplied snapshot.",
+          "evidence": [],
+          "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+        },
+        {
+          "id": "M3",
+          "layer": "Map",
+          "title": "Authoritative framework implementation",
+          "status": "unknown",
+          "detail": "No supported framework authority declaration; package presence alone does not establish ownership.",
+          "evidence": [],
+          "action": "Record authoritative implementation entry and product/framework applicability."
+        }
+      ],
+      "pass": 1,
+      "gap": 0,
+      "unknown": 2
+    },
+    {
+      "layer": "Contextualize",
+      "checks": [
+        {
+          "id": "C1",
+          "layer": "Contextualize",
+          "title": "Scoped rules with owners",
+          "status": "unknown",
+          "detail": "No supported scoped rule inventory found; external policies may exist.",
+          "evidence": [],
+          "action": "List enterprise, product and task rules with their authority and source."
+        },
+        {
+          "id": "C2",
+          "layer": "Contextualize",
+          "title": "Exceptions and deprecations",
+          "status": "unknown",
+          "detail": "No explicit exception/deprecation inventory or review attestation.",
+          "evidence": [],
+          "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+        },
+        {
+          "id": "C3",
+          "layer": "Contextualize",
+          "title": "Missing-rule escalation",
+          "status": "unknown",
+          "detail": "No supported human-review escalation policy supplied.",
+          "evidence": [],
+          "action": "Specify who approves new patterns; stop instead of silently inventing them."
+        },
+        {
+          "id": "C4",
+          "layer": "Contextualize",
+          "title": "Context delivery and loading",
+          "status": "unknown",
+          "detail": "No declared context-delivery map; cannot tell what guidance the agent receives or when.",
+          "evidence": [],
+          "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+        }
+      ],
+      "pass": 0,
+      "gap": 0,
+      "unknown": 4
+    },
+    {
+      "layer": "Verify",
+      "checks": [
+        {
+          "id": "V1",
+          "layer": "Verify",
+          "title": "Source-level test evidence",
+          "status": "pass",
+          "detail": "7 test file(s) found; assertions detected in 6 sample file(s). No tests have been executed.",
+          "evidence": [
+            {
+              "path": "projects/angular/button/button-group/button-group.spec.ts",
+              "line": 50,
+              "excerpt": "expect(compiled.textContent).toMatch(/Button 1/)"
+            },
+            {
+              "path": "projects/angular/button/button-group/button.spec.ts",
+              "line": 120,
+              "excerpt": "expect(componentInstance.button1.classNames).toBe('btn')"
+            },
+            {
+              "path": "projects/angular/button/button-loading/loading-button.spec.ts",
+              "line": 39,
+              "excerpt": "expect(fixture.nativeElement.querySelector('.spinner')).toBeTruthy()"
+            },
+            {
+              "path": "projects/angular/button/button-zoneless.spec.ts",
+              "line": 119,
+              "excerpt": "expect(inlineLabels()).toEqual(['First', 'Second', 'Third'])"
+            },
+            {
+              "path": "projects/angular/button/providers/button-group-focus-handler.spec.ts",
+              "line": 85,
+              "excerpt": "expect(testContext.focusHandler).not.toBeNull()"
+            },
+            {
+              "path": "projects/angular/forms/input/input.spec.ts",
+              "line": 89,
+              "excerpt": "expect(valueChanges).toBe(0)"
+            }
+          ],
+          "action": "Provide component state and interaction tests, then execute them separately."
+        },
+        {
+          "id": "V2",
+          "layer": "Verify",
+          "title": "Accessibility verification signals",
+          "status": "unknown",
+          "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+          "evidence": [],
+          "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+        },
+        {
+          "id": "V3",
+          "layer": "Verify",
+          "title": "Rule-to-test traceability",
+          "status": "unknown",
+          "detail": "No supported rule-to-test references; assertions alone do not establish policy coverage.",
+          "evidence": [],
+          "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+        },
+        {
+          "id": "V4",
+          "layer": "Verify",
+          "title": "Scoped approved-token compliance",
+          "status": "unknown",
+          "detail": "No explicit token-use policy; raw values are not judged without a declared allowlist and scope.",
+          "evidence": [],
+          "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+        }
+      ],
+      "pass": 1,
+      "gap": 0,
+      "unknown": 3
+    }
+  ],
+  "results": [
+    {
+      "id": "D1",
+      "layer": "Define",
+      "title": "Machine-readable token inventory",
+      "status": "pass",
+      "detail": "1610 token declarations parsed; 248 semantic-name candidates; 1181 alias candidates. Naming semantics still need review.",
+      "evidence": [
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 12,
+          "excerpt": "$clr-btn-vertical-margin: var(--clr-btn-vertical-margin) !default"
+        },
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 17,
+          "excerpt": "$clr-btn-horizontal-margin: var(--clr-btn-horizontal-margin) !default"
+        },
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 21,
+          "excerpt": "$clr-btn-horizontal-padding: var(--clr-btn-horizontal-padding) !default"
+        },
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 22,
+          "excerpt": "$clr-btn-vertical-padding: var(--clr-btn-vertical-padding) !default"
+        },
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 23,
+          "excerpt": "$clr-btn-padding: var(--clr-btn-padding) !default"
+        },
+        {
+          "path": "projects/angular/button/_variables.buttons.scss",
+          "line": 24,
+          "excerpt": "$clr-btn-gap: var(--clr-btn-gap) !default"
+        }
+      ],
+      "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+    },
+    {
+      "id": "D2",
+      "layer": "Define",
+      "title": "Discoverable implementation components",
+      "status": "pass",
+      "detail": "Component export patterns found in 8 source file(s); not a complete API inventory.",
+      "evidence": [
+        {
+          "path": ".storybook/stories/components/button/button-group.storybook.component.ts",
+          "line": 71,
+          "excerpt": "export class ButtonGroupStorybookComponent"
+        },
+        {
+          "path": ".storybook/stories/components/button/button.storybook.component.ts",
+          "line": 170,
+          "excerpt": "export class ButtonStorybookComponent"
+        },
+        {
+          "path": ".storybook/stories/components/forms/input/column-width.storybook.component.ts",
+          "line": 111,
+          "excerpt": "export class FormsStoryComponent"
+        },
+        {
+          "path": ".storybook/stories/components/forms/input/group.storybook.component.ts",
+          "line": 69,
+          "excerpt": "export class FormsStoryComponent"
+        },
+        {
+          "path": ".storybook/stories/components/forms/input/states-components.storybook.component.ts",
+          "line": 175,
+          "excerpt": "export class FormsStoryComponent"
+        },
+        {
+          "path": "projects/angular/button/button-group/button-group.module.ts",
+          "line": 16,
+          "excerpt": "export const CLR_BUTTON_GROUP_DIRECTIVES"
+        },
+        {
+          "path": "projects/angular/button/button-group/button-group.ts",
+          "line": 52,
+          "excerpt": "export class ClrButtonGroup"
+        },
+        {
+          "path": "projects/angular/button/button-group/button.ts",
+          "line": 46,
+          "excerpt": "export class ClrButton"
+        }
+      ],
+      "action": "Use stable named exports and document the public component API."
+    },
+    {
+      "id": "D3",
+      "layer": "Define",
+      "title": "Explicit variants and states",
+      "status": "pass",
+      "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+      "evidence": [
+        {
+          "path": ".storybook/stories/components/button/button-group.storybook.component.ts",
+          "line": 83,
+          "excerpt": "loading ="
+        },
+        {
+          "path": ".storybook/stories/components/button/button.storybook.component.ts",
+          "line": 180,
+          "excerpt": "disabled ="
+        },
+        {
+          "path": ".storybook/stories/components/forms/input/states-components.storybook.component.ts",
+          "line": 83,
+          "excerpt": "size="
+        },
+        {
+          "path": "projects/angular/button/button-group/button.ts",
+          "line": 144,
+          "excerpt": "loading ="
+        },
+        {
+          "path": "projects/angular/button/button-loading/loading-button.ts",
+          "line": 91,
+          "excerpt": "disabled:"
+        },
+        {
+          "path": ".storybook/stories/components/button/button-group.stories.ts",
+          "line": 35,
+          "excerpt": "argTypes:"
+        },
+        {
+          "path": ".storybook/stories/components/button/button.stories.ts",
+          "line": 36,
+          "excerpt": "argTypes:"
+        },
+        {
+          "path": ".storybook/stories/components/button/buttons-loading.stories.ts",
+          "line": 36,
+          "excerpt": "argTypes:"
+        }
+      ],
+      "action": "Document approved states, allowed variants and incompatible combinations."
+    },
+    {
+      "id": "D4",
+      "layer": "Define",
+      "title": "Usage guidance beyond appearance",
+      "status": "pass",
+      "detail": "Usage-intent language appears in documentation; its authority and completeness are not verified.",
+      "evidence": [
+        {
+          "path": "projects/angular/button/GUIDE.md",
+          "line": 28,
+          "excerpt": "use a real `<button>` (or `<a class=\"btn\">` for"
+        },
+        {
+          "path": "projects/angular/button/button-group/GUIDE.md",
+          "line": 53,
+          "excerpt": "Use a flat group (`btn-link`) for"
+        }
+      ],
+      "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+    },
+    {
+      "id": "M1",
+      "layer": "Map",
+      "title": "Source-to-Storybook relationship",
+      "status": "pass",
+      "detail": "2 story file(s) share a component filename with source. This is a naming match, not runtime resolution.",
+      "evidence": [
+        {
+          "path": ".storybook/stories/components/button/button-group.stories.ts",
+          "line": 8,
+          "excerpt": "import { ClrButtonGroup, ClrButtonGroupModule } from '@clr/angular/button';"
+        },
+        {
+          "path": ".storybook/stories/components/button/button.stories.ts",
+          "line": 9,
+          "excerpt": "import { ClrButton } from '@clr/angular/button';"
+        }
+      ],
+      "action": "Provide explicit story IDs and source references."
+    },
+    {
+      "id": "M2",
+      "layer": "Map",
+      "title": "Design-to-code mapping",
+      "status": "unknown",
+      "detail": "No explicit supported design mapping found in the supplied snapshot.",
+      "evidence": [],
+      "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+    },
+    {
+      "id": "M3",
+      "layer": "Map",
+      "title": "Authoritative framework implementation",
+      "status": "unknown",
+      "detail": "No supported framework authority declaration; package presence alone does not establish ownership.",
+      "evidence": [],
+      "action": "Record authoritative implementation entry and product/framework applicability."
+    },
+    {
+      "id": "C1",
+      "layer": "Contextualize",
+      "title": "Scoped rules with owners",
+      "status": "unknown",
+      "detail": "No supported scoped rule inventory found; external policies may exist.",
+      "evidence": [],
+      "action": "List enterprise, product and task rules with their authority and source."
+    },
+    {
+      "id": "C2",
+      "layer": "Contextualize",
+      "title": "Exceptions and deprecations",
+      "status": "unknown",
+      "detail": "No explicit exception/deprecation inventory or review attestation.",
+      "evidence": [],
+      "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+    },
+    {
+      "id": "C3",
+      "layer": "Contextualize",
+      "title": "Missing-rule escalation",
+      "status": "unknown",
+      "detail": "No supported human-review escalation policy supplied.",
+      "evidence": [],
+      "action": "Specify who approves new patterns; stop instead of silently inventing them."
+    },
+    {
+      "id": "V1",
+      "layer": "Verify",
+      "title": "Source-level test evidence",
+      "status": "pass",
+      "detail": "7 test file(s) found; assertions detected in 6 sample file(s). No tests have been executed.",
+      "evidence": [
+        {
+          "path": "projects/angular/button/button-group/button-group.spec.ts",
+          "line": 50,
+          "excerpt": "expect(compiled.textContent).toMatch(/Button 1/)"
+        },
+        {
+          "path": "projects/angular/button/button-group/button.spec.ts",
+          "line": 120,
+          "excerpt": "expect(componentInstance.button1.classNames).toBe('btn')"
+        },
+        {
+          "path": "projects/angular/button/button-loading/loading-button.spec.ts",
+          "line": 39,
+          "excerpt": "expect(fixture.nativeElement.querySelector('.spinner')).toBeTruthy()"
+        },
+        {
+          "path": "projects/angular/button/button-zoneless.spec.ts",
+          "line": 119,
+          "excerpt": "expect(inlineLabels()).toEqual(['First', 'Second', 'Third'])"
+        },
+        {
+          "path": "projects/angular/button/providers/button-group-focus-handler.spec.ts",
+          "line": 85,
+          "excerpt": "expect(testContext.focusHandler).not.toBeNull()"
+        },
+        {
+          "path": "projects/angular/forms/input/input.spec.ts",
+          "line": 89,
+          "excerpt": "expect(valueChanges).toBe(0)"
+        }
+      ],
+      "action": "Provide component state and interaction tests, then execute them separately."
+    },
+    {
+      "id": "V2",
+      "layer": "Verify",
+      "title": "Accessibility verification signals",
+      "status": "unknown",
+      "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+      "evidence": [],
+      "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+    },
+    {
+      "id": "V3",
+      "layer": "Verify",
+      "title": "Rule-to-test traceability",
+      "status": "unknown",
+      "detail": "No supported rule-to-test references; assertions alone do not establish policy coverage.",
+      "evidence": [],
+      "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+    },
+    {
+      "id": "D5",
+      "layer": "Define",
+      "title": "Component contract coverage",
+      "status": "unknown",
+      "detail": "No declared component contract inventory; section coverage cannot be assessed.",
+      "evidence": [],
+      "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+    },
+    {
+      "id": "V4",
+      "layer": "Verify",
+      "title": "Scoped approved-token compliance",
+      "status": "unknown",
+      "detail": "No explicit token-use policy; raw values are not judged without a declared allowlist and scope.",
+      "evidence": [],
+      "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+    },
+    {
+      "id": "C4",
+      "layer": "Contextualize",
+      "title": "Context delivery and loading",
+      "status": "unknown",
+      "detail": "No declared context-delivery map; cannot tell what guidance the agent receives or when.",
+      "evidence": [],
+      "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+    }
+  ],
+  "limitations": [
+    "Static, bounded scanner; positive signals are not certification or compliance.",
+    "Missing evidence is unknown for partial snapshots. Explicit broken declarations are flagged.",
+    "No Figma API, browser accessibility run, test execution, or AI-generation evaluation in this version.",
+    "No uploads leave the browser; inputs are not executed."
+  ]
+}

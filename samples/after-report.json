@@ -1,0 +1,646 @@
+{
+  "name": "after",
+  "scope": "complete",
+  "version": "0.4-candidate",
+  "manifest": {
+    "status": "read",
+    "path": "design-system.audit.json"
+  },
+  "files": 12,
+  "skipped": 0,
+  "counts": {
+    "pass": 15,
+    "gap": 1,
+    "unknown": 0
+  },
+  "layers": [
+    {
+      "layer": "Define",
+      "checks": [
+        {
+          "id": "D1",
+          "layer": "Define",
+          "title": "Machine-readable token inventory",
+          "status": "pass",
+          "detail": "5 token declarations parsed; 3 semantic-name candidates; 1 alias candidates. Naming semantics still need review.",
+          "evidence": [
+            {
+              "path": "tokens/approved.css",
+              "line": 1,
+              "excerpt": "--color-action-primary: #1463d6"
+            },
+            {
+              "path": "tokens/approved.css",
+              "line": 1,
+              "excerpt": "--space-component-medium: 12px"
+            },
+            {
+              "path": "tokens/tokens.json",
+              "line": 1,
+              "excerpt": "color.blue.600, color.action.primary, spacing.component.medium"
+            }
+          ],
+          "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+        },
+        {
+          "id": "D2",
+          "layer": "Define",
+          "title": "Discoverable implementation components",
+          "status": "pass",
+          "detail": "Component export patterns found in 1 source file(s); not a complete API inventory.",
+          "evidence": [
+            {
+              "path": "components/FilterPanel.jsx",
+              "line": 2,
+              "excerpt": "export function FilterPanel"
+            }
+          ],
+          "action": "Use stable named exports and document the public component API."
+        },
+        {
+          "id": "D3",
+          "layer": "Define",
+          "title": "Explicit variants and states",
+          "status": "pass",
+          "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+          "evidence": [
+            {
+              "path": "components/FilterPanel.jsx",
+              "line": 2,
+              "excerpt": "disabled ="
+            },
+            {
+              "path": "components/FilterPanel.stories.js",
+              "line": 2,
+              "excerpt": "argTypes:"
+            }
+          ],
+          "action": "Document approved states, allowed variants and incompatible combinations."
+        },
+        {
+          "id": "D4",
+          "layer": "Define",
+          "title": "Usage guidance beyond appearance",
+          "status": "pass",
+          "detail": "Usage-intent language appears in documentation; its authority and completeness are not verified.",
+          "evidence": [
+            {
+              "path": "docs/filter-panel.md",
+              "line": 2,
+              "excerpt": "When to use"
+            }
+          ],
+          "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+        },
+        {
+          "id": "D5",
+          "layer": "Define",
+          "title": "Component contract coverage",
+          "status": "pass",
+          "detail": "1/1 declared component contracts have source and non-placeholder usage, API, states, accessibility and example sections.  Completeness of the actual content still requires review.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 39,
+              "excerpt": "componentContracts declaration"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 2,
+              "excerpt": "## When to use"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 9,
+              "excerpt": "## API"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 11,
+              "excerpt": "## States"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 13,
+              "excerpt": "## Accessibility"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 15,
+              "excerpt": "## Examples"
+            }
+          ],
+          "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+        }
+      ],
+      "pass": 5,
+      "gap": 0,
+      "unknown": 0
+    },
+    {
+      "layer": "Map",
+      "checks": [
+        {
+          "id": "M1",
+          "layer": "Map",
+          "title": "Source-to-Storybook relationship",
+          "status": "pass",
+          "detail": "1 story file(s) share a component filename with source. This is a naming match, not runtime resolution.",
+          "evidence": [
+            {
+              "path": "components/FilterPanel.stories.js",
+              "line": 1,
+              "excerpt": "import { FilterPanel } from './FilterPanel.jsx';"
+            }
+          ],
+          "action": "Provide explicit story IDs and source references."
+        },
+        {
+          "id": "M2",
+          "layer": "Map",
+          "title": "Design-to-code mapping",
+          "status": "pass",
+          "detail": "1/1 declared mappings resolve to supplied code and story paths. Design IDs not independently verified.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 3,
+              "excerpt": "mappings declaration"
+            }
+          ],
+          "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+        },
+        {
+          "id": "M3",
+          "layer": "Map",
+          "title": "Authoritative framework implementation",
+          "status": "pass",
+          "detail": "1 framework record(s) declared; 1 entry path(s) resolve to supported implementation source.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 10,
+              "excerpt": "frameworks declaration"
+            }
+          ],
+          "action": "Record authoritative implementation entry and product/framework applicability."
+        }
+      ],
+      "pass": 3,
+      "gap": 0,
+      "unknown": 0
+    },
+    {
+      "layer": "Contextualize",
+      "checks": [
+        {
+          "id": "C1",
+          "layer": "Contextualize",
+          "title": "Scoped rules with owners",
+          "status": "pass",
+          "detail": "1/1 rules declare scope, owner and ID found in their source.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 16,
+              "excerpt": "rules declaration"
+            }
+          ],
+          "action": "List enterprise, product and task rules with their authority and source."
+        },
+        {
+          "id": "C2",
+          "layer": "Contextualize",
+          "title": "Exceptions and deprecations",
+          "status": "pass",
+          "detail": "Manifest declares exception inventory reviewed (not independently validated).",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 24,
+              "excerpt": "exceptions declaration"
+            }
+          ],
+          "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+        },
+        {
+          "id": "C3",
+          "layer": "Contextualize",
+          "title": "Missing-rule escalation",
+          "status": "pass",
+          "detail": "Manifest instructs agents to stop and seek review when no approved rule exists.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 27,
+              "excerpt": "escalation declaration"
+            }
+          ],
+          "action": "Specify who approves new patterns; stop instead of silently inventing them."
+        },
+        {
+          "id": "C4",
+          "layer": "Contextualize",
+          "title": "Context delivery and loading",
+          "status": "pass",
+          "detail": "2/2 declared routes have intent, mechanism, timing, owner and source evidence.   Static routing declaration only; actual agent retrieval not verified.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 61,
+              "excerpt": "contextDelivery declaration"
+            },
+            {
+              "path": "docs/filter-rules.md",
+              "line": 1,
+              "excerpt": "constraint → rule (always); declared owner Product Design"
+            },
+            {
+              "path": "docs/filter-panel.md",
+              "line": 1,
+              "excerpt": "guideline → doc (on-demand); declared owner Design System Lead"
+            }
+          ],
+          "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+        }
+      ],
+      "pass": 4,
+      "gap": 0,
+      "unknown": 0
+    },
+    {
+      "layer": "Verify",
+      "checks": [
+        {
+          "id": "V1",
+          "layer": "Verify",
+          "title": "Source-level test evidence",
+          "status": "pass",
+          "detail": "1 test file(s) found; assertions detected in 1 sample file(s). No tests have been executed.",
+          "evidence": [
+            {
+              "path": "tests/filter-state.test.mjs",
+              "line": 3,
+              "excerpt": "assert.deepEqual(commitFilter(['all'],['new'],'apply'),['new'])"
+            }
+          ],
+          "action": "Provide component state and interaction tests, then execute them separately."
+        },
+        {
+          "id": "V2",
+          "layer": "Verify",
+          "title": "Accessibility verification signals",
+          "status": "gap",
+          "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+          "evidence": [],
+          "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+        },
+        {
+          "id": "V3",
+          "layer": "Verify",
+          "title": "Rule-to-test traceability",
+          "status": "pass",
+          "detail": "1/1 declarations have a matching rule ID and recognized nontrivial assertion signal; 0 broken reference(s), 0 uncertain.  Static linkage only; actual rule coverage and test execution are unverified.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 32,
+              "excerpt": "verification declaration"
+            }
+          ],
+          "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+        },
+        {
+          "id": "V4",
+          "layer": "Verify",
+          "title": "Scoped approved-token compliance",
+          "status": "pass",
+          "detail": "2 simple CSS declarations evaluated across declared files/properties; 0 violations, 0 explicit literal exceptions, 0 unresolved compound values.  No runtime CSS cascade or unscoped files assessed.",
+          "evidence": [
+            {
+              "path": "design-system.audit.json",
+              "line": 45,
+              "excerpt": "tokenPolicy declaration"
+            },
+            {
+              "path": "components/filter-panel.css",
+              "line": 1,
+              "excerpt": "padding: var(--space-component-medium)"
+            },
+            {
+              "path": "components/filter-panel.css",
+              "line": 2,
+              "excerpt": "color: var(--color-action-primary)"
+            }
+          ],
+          "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+        }
+      ],
+      "pass": 3,
+      "gap": 1,
+      "unknown": 0
+    }
+  ],
+  "results": [
+    {
+      "id": "D1",
+      "layer": "Define",
+      "title": "Machine-readable token inventory",
+      "status": "pass",
+      "detail": "5 token declarations parsed; 3 semantic-name candidates; 1 alias candidates. Naming semantics still need review.",
+      "evidence": [
+        {
+          "path": "tokens/approved.css",
+          "line": 1,
+          "excerpt": "--color-action-primary: #1463d6"
+        },
+        {
+          "path": "tokens/approved.css",
+          "line": 1,
+          "excerpt": "--space-component-medium: 12px"
+        },
+        {
+          "path": "tokens/tokens.json",
+          "line": 1,
+          "excerpt": "color.blue.600, color.action.primary, spacing.component.medium"
+        }
+      ],
+      "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+    },
+    {
+      "id": "D2",
+      "layer": "Define",
+      "title": "Discoverable implementation components",
+      "status": "pass",
+      "detail": "Component export patterns found in 1 source file(s); not a complete API inventory.",
+      "evidence": [
+        {
+          "path": "components/FilterPanel.jsx",
+          "line": 2,
+          "excerpt": "export function FilterPanel"
+        }
+      ],
+      "action": "Use stable named exports and document the public component API."
+    },
+    {
+      "id": "D3",
+      "layer": "Define",
+      "title": "Explicit variants and states",
+      "status": "pass",
+      "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+      "evidence": [
+        {
+          "path": "components/FilterPanel.jsx",
+          "line": 2,
+          "excerpt": "disabled ="
+        },
+        {
+          "path": "components/FilterPanel.stories.js",
+          "line": 2,
+          "excerpt": "argTypes:"
+        }
+      ],
+      "action": "Document approved states, allowed variants and incompatible combinations."
+    },
+    {
+      "id": "D4",
+      "layer": "Define",
+      "title": "Usage guidance beyond appearance",
+      "status": "pass",
+      "detail": "Usage-intent language appears in documentation; its authority and completeness are not verified.",
+      "evidence": [
+        {
+          "path": "docs/filter-panel.md",
+          "line": 2,
+          "excerpt": "When to use"
+        }
+      ],
+      "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+    },
+    {
+      "id": "M1",
+      "layer": "Map",
+      "title": "Source-to-Storybook relationship",
+      "status": "pass",
+      "detail": "1 story file(s) share a component filename with source. This is a naming match, not runtime resolution.",
+      "evidence": [
+        {
+          "path": "components/FilterPanel.stories.js",
+          "line": 1,
+          "excerpt": "import { FilterPanel } from './FilterPanel.jsx';"
+        }
+      ],
+      "action": "Provide explicit story IDs and source references."
+    },
+    {
+      "id": "M2",
+      "layer": "Map",
+      "title": "Design-to-code mapping",
+      "status": "pass",
+      "detail": "1/1 declared mappings resolve to supplied code and story paths. Design IDs not independently verified.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 3,
+          "excerpt": "mappings declaration"
+        }
+      ],
+      "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+    },
+    {
+      "id": "M3",
+      "layer": "Map",
+      "title": "Authoritative framework implementation",
+      "status": "pass",
+      "detail": "1 framework record(s) declared; 1 entry path(s) resolve to supported implementation source.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 10,
+          "excerpt": "frameworks declaration"
+        }
+      ],
+      "action": "Record authoritative implementation entry and product/framework applicability."
+    },
+    {
+      "id": "C1",
+      "layer": "Contextualize",
+      "title": "Scoped rules with owners",
+      "status": "pass",
+      "detail": "1/1 rules declare scope, owner and ID found in their source.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 16,
+          "excerpt": "rules declaration"
+        }
+      ],
+      "action": "List enterprise, product and task rules with their authority and source."
+    },
+    {
+      "id": "C2",
+      "layer": "Contextualize",
+      "title": "Exceptions and deprecations",
+      "status": "pass",
+      "detail": "Manifest declares exception inventory reviewed (not independently validated).",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 24,
+          "excerpt": "exceptions declaration"
+        }
+      ],
+      "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+    },
+    {
+      "id": "C3",
+      "layer": "Contextualize",
+      "title": "Missing-rule escalation",
+      "status": "pass",
+      "detail": "Manifest instructs agents to stop and seek review when no approved rule exists.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 27,
+          "excerpt": "escalation declaration"
+        }
+      ],
+      "action": "Specify who approves new patterns; stop instead of silently inventing them."
+    },
+    {
+      "id": "V1",
+      "layer": "Verify",
+      "title": "Source-level test evidence",
+      "status": "pass",
+      "detail": "1 test file(s) found; assertions detected in 1 sample file(s). No tests have been executed.",
+      "evidence": [
+        {
+          "path": "tests/filter-state.test.mjs",
+          "line": 3,
+          "excerpt": "assert.deepEqual(commitFilter(['all'],['new'],'apply'),['new'])"
+        }
+      ],
+      "action": "Provide component state and interaction tests, then execute them separately."
+    },
+    {
+      "id": "V2",
+      "layer": "Verify",
+      "title": "Accessibility verification signals",
+      "status": "gap",
+      "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+      "evidence": [],
+      "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+    },
+    {
+      "id": "V3",
+      "layer": "Verify",
+      "title": "Rule-to-test traceability",
+      "status": "pass",
+      "detail": "1/1 declarations have a matching rule ID and recognized nontrivial assertion signal; 0 broken reference(s), 0 uncertain.  Static linkage only; actual rule coverage and test execution are unverified.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 32,
+          "excerpt": "verification declaration"
+        }
+      ],
+      "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+    },
+    {
+      "id": "D5",
+      "layer": "Define",
+      "title": "Component contract coverage",
+      "status": "pass",
+      "detail": "1/1 declared component contracts have source and non-placeholder usage, API, states, accessibility and example sections.  Completeness of the actual content still requires review.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 39,
+          "excerpt": "componentContracts declaration"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 2,
+          "excerpt": "## When to use"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 9,
+          "excerpt": "## API"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 11,
+          "excerpt": "## States"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 13,
+          "excerpt": "## Accessibility"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 15,
+          "excerpt": "## Examples"
+        }
+      ],
+      "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+    },
+    {
+      "id": "V4",
+      "layer": "Verify",
+      "title": "Scoped approved-token compliance",
+      "status": "pass",
+      "detail": "2 simple CSS declarations evaluated across declared files/properties; 0 violations, 0 explicit literal exceptions, 0 unresolved compound values.  No runtime CSS cascade or unscoped files assessed.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 45,
+          "excerpt": "tokenPolicy declaration"
+        },
+        {
+          "path": "components/filter-panel.css",
+          "line": 1,
+          "excerpt": "padding: var(--space-component-medium)"
+        },
+        {
+          "path": "components/filter-panel.css",
+          "line": 2,
+          "excerpt": "color: var(--color-action-primary)"
+        }
+      ],
+      "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+    },
+    {
+      "id": "C4",
+      "layer": "Contextualize",
+      "title": "Context delivery and loading",
+      "status": "pass",
+      "detail": "2/2 declared routes have intent, mechanism, timing, owner and source evidence.   Static routing declaration only; actual agent retrieval not verified.",
+      "evidence": [
+        {
+          "path": "design-system.audit.json",
+          "line": 61,
+          "excerpt": "contextDelivery declaration"
+        },
+        {
+          "path": "docs/filter-rules.md",
+          "line": 1,
+          "excerpt": "constraint → rule (always); declared owner Product Design"
+        },
+        {
+          "path": "docs/filter-panel.md",
+          "line": 1,
+          "excerpt": "guideline → doc (on-demand); declared owner Design System Lead"
+        }
+      ],
+      "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+    }
+  ],
+  "limitations": [
+    "Static, bounded scanner; positive signals are not certification or compliance.",
+    "Missing evidence is unknown for partial snapshots. Explicit broken declarations are flagged.",
+    "No Figma API, browser accessibility run, test execution, or AI-generation evaluation in this version.",
+    "No uploads leave the browser; inputs are not executed."
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "name": "before",
+  "scope": "complete",
+  "version": "0.4-candidate",
+  "manifest": {
+    "status": "not-supplied"
+  },
+  "files": 1,
+  "skipped": 0,
+  "counts": {
+    "pass": 2,
+    "gap": 14,
+    "unknown": 0
+  },
+  "layers": [
+    {
+      "layer": "Define",
+      "checks": [
+        {
+          "id": "D1",
+          "layer": "Define",
+          "title": "Machine-readable token inventory",
+          "status": "gap",
+          "detail": "No supported token declarations were parsed in supplied files.",
+          "evidence": [],
+          "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+        },
+        {
+          "id": "D2",
+          "layer": "Define",
+          "title": "Discoverable implementation components",
+          "status": "pass",
+          "detail": "Component export patterns found in 1 source file(s); not a complete API inventory.",
+          "evidence": [
+            {
+              "path": "components/FilterPanel.jsx",
+              "line": 2,
+              "excerpt": "export function FilterPanel"
+            }
+          ],
+          "action": "Use stable named exports and document the public component API."
+        },
+        {
+          "id": "D3",
+          "layer": "Define",
+          "title": "Explicit variants and states",
+          "status": "pass",
+          "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+          "evidence": [
+            {
+              "path": "components/FilterPanel.jsx",
+              "line": 3,
+              "excerpt": "disabled="
+            }
+          ],
+          "action": "Document approved states, allowed variants and incompatible combinations."
+        },
+        {
+          "id": "D4",
+          "layer": "Define",
+          "title": "Usage guidance beyond appearance",
+          "status": "gap",
+          "detail": "No explicit usage-intent signal identified in supplied docs.",
+          "evidence": [],
+          "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+        },
+        {
+          "id": "D5",
+          "layer": "Define",
+          "title": "Component contract coverage",
+          "status": "gap",
+          "detail": "No declared component contract inventory; section coverage cannot be assessed.",
+          "evidence": [],
+          "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+        }
+      ],
+      "pass": 2,
+      "gap": 3,
+      "unknown": 0
+    },
+    {
+      "layer": "Map",
+      "checks": [
+        {
+          "id": "M1",
+          "layer": "Map",
+          "title": "Source-to-Storybook relationship",
+          "status": "gap",
+          "detail": "No matching component/story pair in supplied files.",
+          "evidence": [],
+          "action": "Provide explicit story IDs and source references."
+        },
+        {
+          "id": "M2",
+          "layer": "Map",
+          "title": "Design-to-code mapping",
+          "status": "gap",
+          "detail": "No explicit supported design mapping found in the supplied snapshot.",
+          "evidence": [],
+          "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+        },
+        {
+          "id": "M3",
+          "layer": "Map",
+          "title": "Authoritative framework implementation",
+          "status": "gap",
+          "detail": "No supported framework authority declaration; package presence alone does not establish ownership.",
+          "evidence": [],
+          "action": "Record authoritative implementation entry and product/framework applicability."
+        }
+      ],
+      "pass": 0,
+      "gap": 3,
+      "unknown": 0
+    },
+    {
+      "layer": "Contextualize",
+      "checks": [
+        {
+          "id": "C1",
+          "layer": "Contextualize",
+          "title": "Scoped rules with owners",
+          "status": "gap",
+          "detail": "No supported scoped rule inventory found; external policies may exist.",
+          "evidence": [],
+          "action": "List enterprise, product and task rules with their authority and source."
+        },
+        {
+          "id": "C2",
+          "layer": "Contextualize",
+          "title": "Exceptions and deprecations",
+          "status": "gap",
+          "detail": "No explicit exception/deprecation inventory or review attestation.",
+          "evidence": [],
+          "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+        },
+        {
+          "id": "C3",
+          "layer": "Contextualize",
+          "title": "Missing-rule escalation",
+          "status": "gap",
+          "detail": "No supported human-review escalation policy supplied.",
+          "evidence": [],
+          "action": "Specify who approves new patterns; stop instead of silently inventing them."
+        },
+        {
+          "id": "C4",
+          "layer": "Contextualize",
+          "title": "Context delivery and loading",
+          "status": "gap",
+          "detail": "No declared context-delivery map; cannot tell what guidance the agent receives or when.",
+          "evidence": [],
+          "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+        }
+      ],
+      "pass": 0,
+      "gap": 4,
+      "unknown": 0
+    },
+    {
+      "layer": "Verify",
+      "checks": [
+        {
+          "id": "V1",
+          "layer": "Verify",
+          "title": "Source-level test evidence",
+          "status": "gap",
+          "detail": "No supported test/assertion files detected in supplied snapshot.",
+          "evidence": [],
+          "action": "Provide component state and interaction tests, then execute them separately."
+        },
+        {
+          "id": "V2",
+          "layer": "Verify",
+          "title": "Accessibility verification signals",
+          "status": "gap",
+          "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+          "evidence": [],
+          "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+        },
+        {
+          "id": "V3",
+          "layer": "Verify",
+          "title": "Rule-to-test traceability",
+          "status": "gap",
+          "detail": "No supported rule-to-test references; assertions alone do not establish policy coverage.",
+          "evidence": [],
+          "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+        },
+        {
+          "id": "V4",
+          "layer": "Verify",
+          "title": "Scoped approved-token compliance",
+          "status": "gap",
+          "detail": "No explicit token-use policy; raw values are not judged without a declared allowlist and scope.",
+          "evidence": [],
+          "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+        }
+      ],
+      "pass": 0,
+      "gap": 4,
+      "unknown": 0
+    }
+  ],
+  "results": [
+    {
+      "id": "D1",
+      "layer": "Define",
+      "title": "Machine-readable token inventory",
+      "status": "gap",
+      "detail": "No supported token declarations were parsed in supplied files.",
+      "evidence": [],
+      "action": "Export tokens as structured JSON or CSS custom properties; include semantic aliases."
+    },
+    {
+      "id": "D2",
+      "layer": "Define",
+      "title": "Discoverable implementation components",
+      "status": "pass",
+      "detail": "Component export patterns found in 1 source file(s); not a complete API inventory.",
+      "evidence": [
+        {
+          "path": "components/FilterPanel.jsx",
+          "line": 2,
+          "excerpt": "export function FilterPanel"
+        }
+      ],
+      "action": "Use stable named exports and document the public component API."
+    },
+    {
+      "id": "D3",
+      "layer": "Define",
+      "title": "Explicit variants and states",
+      "status": "pass",
+      "detail": "Static variant/state or props signals found; completeness and valid combinations are not verified.",
+      "evidence": [
+        {
+          "path": "components/FilterPanel.jsx",
+          "line": 3,
+          "excerpt": "disabled="
+        }
+      ],
+      "action": "Document approved states, allowed variants and incompatible combinations."
+    },
+    {
+      "id": "D4",
+      "layer": "Define",
+      "title": "Usage guidance beyond appearance",
+      "status": "gap",
+      "detail": "No explicit usage-intent signal identified in supplied docs.",
+      "evidence": [],
+      "action": "Describe when to use, when not to use, hierarchy and expected behavior."
+    },
+    {
+      "id": "M1",
+      "layer": "Map",
+      "title": "Source-to-Storybook relationship",
+      "status": "gap",
+      "detail": "No matching component/story pair in supplied files.",
+      "evidence": [],
+      "action": "Provide explicit story IDs and source references."
+    },
+    {
+      "id": "M2",
+      "layer": "Map",
+      "title": "Design-to-code mapping",
+      "status": "gap",
+      "detail": "No explicit supported design mapping found in the supplied snapshot.",
+      "evidence": [],
+      "action": "Declare component design ID, framework, code path and story; confirm mappings against authorized design sources."
+    },
+    {
+      "id": "M3",
+      "layer": "Map",
+      "title": "Authoritative framework implementation",
+      "status": "gap",
+      "detail": "No supported framework authority declaration; package presence alone does not establish ownership.",
+      "evidence": [],
+      "action": "Record authoritative implementation entry and product/framework applicability."
+    },
+    {
+      "id": "C1",
+      "layer": "Contextualize",
+      "title": "Scoped rules with owners",
+      "status": "gap",
+      "detail": "No supported scoped rule inventory found; external policies may exist.",
+      "evidence": [],
+      "action": "List enterprise, product and task rules with their authority and source."
+    },
+    {
+      "id": "C2",
+      "layer": "Contextualize",
+      "title": "Exceptions and deprecations",
+      "status": "gap",
+      "detail": "No explicit exception/deprecation inventory or review attestation.",
+      "evidence": [],
+      "action": "Document scope, rationale, owner and approved replacement; explicitly distinguish no known exceptions from unknown."
+    },
+    {
+      "id": "C3",
+      "layer": "Contextualize",
+      "title": "Missing-rule escalation",
+      "status": "gap",
+      "detail": "No supported human-review escalation policy supplied.",
+      "evidence": [],
+      "action": "Specify who approves new patterns; stop instead of silently inventing them."
+    },
+    {
+      "id": "V1",
+      "layer": "Verify",
+      "title": "Source-level test evidence",
+      "status": "gap",
+      "detail": "No supported test/assertion files detected in supplied snapshot.",
+      "evidence": [],
+      "action": "Provide component state and interaction tests, then execute them separately."
+    },
+    {
+      "id": "V2",
+      "layer": "Verify",
+      "title": "Accessibility verification signals",
+      "status": "gap",
+      "detail": "No supported accessibility verification signal found in the supplied tests/stories.",
+      "evidence": [],
+      "action": "Add keyboard, role/name, focus and automated accessibility checks; conduct manual evaluation."
+    },
+    {
+      "id": "V3",
+      "layer": "Verify",
+      "title": "Rule-to-test traceability",
+      "status": "gap",
+      "detail": "No supported rule-to-test references; assertions alone do not establish policy coverage.",
+      "evidence": [],
+      "action": "Map rule IDs to executable tests and CI evidence; have a reviewer confirm the assertion checks the intended behavior."
+    },
+    {
+      "id": "D5",
+      "layer": "Define",
+      "title": "Component contract coverage",
+      "status": "gap",
+      "detail": "No declared component contract inventory; section coverage cannot be assessed.",
+      "evidence": [],
+      "action": "Identify in-scope components and link each to a structured contract with usage restrictions, API, states, accessibility and examples. Review semantic content separately."
+    },
+    {
+      "id": "V4",
+      "layer": "Verify",
+      "title": "Scoped approved-token compliance",
+      "status": "gap",
+      "detail": "No explicit token-use policy; raw values are not judged without a declared allowlist and scope.",
+      "evidence": [],
+      "action": "Declare approved variables, target files/properties, and intentional exceptions. Review compound values and generated/runtime CSS separately."
+    },
+    {
+      "id": "C4",
+      "layer": "Contextualize",
+      "title": "Context delivery and loading",
+      "status": "gap",
+      "detail": "No declared context-delivery map; cannot tell what guidance the agent receives or when.",
+      "evidence": [],
+      "action": "Record critical constraints as always-available rules; give on-demand context a trigger and an owner, and link sources from the agent entrypoint. Test actual retrieval separately."
+    }
+  ],
+  "limitations": [
+    "Static, bounded scanner; positive signals are not certification or compliance.",
+    "Missing evidence is unknown for partial snapshots. Explicit broken declarations are flagged.",
+    "No Figma API, browser accessibility run, test execution, or AI-generation evaluation in this version.",
+    "No uploads leave the browser; inputs are not executed."
+  ]
+}

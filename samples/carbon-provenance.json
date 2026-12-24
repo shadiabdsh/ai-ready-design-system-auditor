@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/carbon-design-system/carbon",
+  "commit": "b676983f4e0ae6be892301676ffdafae900d7f9f",
+  "scope": "Six files: React Button source, story, docs, one test file, package metadata, license. Not a full system audit.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "037b3e9eaff51477b270e9082f54b99175e4dd893548654f00995045b68294b8",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/LICENSE"
+    },
+    {
+      "path": "packages/react/src/components/Button/Button.tsx",
+      "sha256": "cc2620884b0648fedb235dccd3ed0ff4bbf1032dfc6d921a50d015aec7e00146",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/packages/react/src/components/Button/Button.tsx"
+    },
+    {
+      "path": "packages/react/src/components/Button/Button.stories.js",
+      "sha256": "0e9e6598b9bb3594add3b8c515166f6fe67d3453845a01a1306d4fef715fe7df",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/packages/react/src/components/Button/Button.stories.js"
+    },
+    {
+      "path": "packages/react/src/components/Button/Button.mdx",
+      "sha256": "35044042d30ddee6ca969f570bddcde04f3dc6f021e6daf985e283c6b457ac38",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/packages/react/src/components/Button/Button.mdx"
+    },
+    {
+      "path": "packages/react/package.json",
+      "sha256": "86d9f15717453f4f67cbbb1783fba7b450a3eeebe56beec96e9c56b1709cf03e",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/packages/react/package.json"
+    },
+    {
+      "path": "packages/react/src/components/Button/__tests__/Button-test.tsx",
+      "sha256": "9435800b27dea96488e29b6d5ffaccb955fc2a1af5971ed5bcf86ec4205396e6",
+      "url": "https://raw.githubusercontent.com/carbon-design-system/carbon/b676983f4e0ae6be892301676ffdafae900d7f9f/packages/react/src/components/Button/__tests__/Button-test.tsx"
+    }
+  ]
+}

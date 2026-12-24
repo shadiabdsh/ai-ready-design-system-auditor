@@ -1,0 +1,15 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync,readdirSync} from 'node:fs';import path from 'node:path';import {audit} from '../dist/audit.mjs';
+const load=name=>Object.fromEntries(readdirSync(new URL('../samples/'+name+'/',import.meta.url),{recursive:true,withFileTypes:true}).filter(x=>x.isFile()).map(x=>{const base=new URL('../samples/'+name+'/',import.meta.url).pathname;const p=path.join(x.parentPath,x.name);return [path.relative(base,p),readFileSync(p,'utf8')]}));
+const st=(r,id)=>r.results.find(x=>x.id===id).status;
+test('16 stable checks across four layers',()=>{let r=audit({});assert.equal(r.results.length,16);assert.equal(new Set(r.results.map(x=>x.id)).size,16);assert.equal(r.layers.length,4);assert.equal(r.counts.unknown,16);});
+test('controlled baseline has two evidence signals and fourteen scoped gaps',()=>{assert.deepEqual(audit(load('before'),{scope:'complete'}).counts,{pass:2,gap:14,unknown:0})});
+test('controlled after state has fifteen positives and unresolved accessibility gap',()=>{const r=audit(load('after'),{scope:'complete'});assert.deepEqual(r.counts,{pass:15,gap:1,unknown:0});assert.equal(st(r,'V2'),'gap')});
+test('partial Carbon snapshot does not treat missing docs as system failure',()=>{const r=audit(load('carbon'));assert.equal(r.files,6);assert.deepEqual(r.counts,{pass:6,gap:0,unknown:10});assert.equal(st(r,'M2'),'unknown')});
+test('explicit broken source mapping is gap even with partial snapshot',()=>{const f=load('after');delete f['components/FilterPanel.stories.js'];assert.equal(st(audit(f),'M2'),'gap')});
+test('invalid JSON manifest surfaces a gap and does not crash',()=>{const r=audit({'design-system.audit.json':'{invalid'});assert.equal(st(r,'M2'),'gap');assert.equal(r.results.length,16)});
+test('malformed nested data safely rejected',()=>{const r=audit({'design-system.audit.json':JSON.stringify({mappings:[null,3],frameworks:[null],rules:[null],exceptions:[null],deprecations:[null],verification:[null]})});for(const id of ['M2','M3','C1','C2','V3'])assert.equal(st(r,id),'gap')});
+test('rule-reference without actual test stays gap',()=>{const f=load('after');delete f['tests/filter-state.test.mjs'];assert.equal(st(audit(f),'V3'),'gap')});
+test('token file with structured alias reports candidate semantics',()=>{const r=audit({'tokens.json':JSON.stringify({color:{action:{primary:{$value:'{color.blue.600}'}}}})});assert.equal(st(r,'D1'),'pass');assert.match(r.results[0].detail,/1 alias/)});
+test('nested manifest relative file references resolve',()=>{const f=Object.fromEntries(Object.entries(load('after')).map(([k,v])=>['project/'+k,v]));assert.equal(st(audit(f),'M2'),'pass');assert.equal(st(audit(f),'V3'),'pass')});
+test('scope distinction changes unknowns to scoped gaps',()=>{const r=audit({}, {scope:'complete'});assert.equal(r.counts.gap,16);assert.equal(r.counts.unknown,0)});
+test('scan does not mutate or execute strings',()=>{const f={'Component.tsx':'export function Comp(){throw new Error("never execute")}'}, copy=JSON.stringify(f);assert.equal(st(audit(f),'D2'),'pass');assert.equal(JSON.stringify(f),copy)});

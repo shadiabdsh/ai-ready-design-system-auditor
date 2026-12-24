@@ -1,0 +1,16 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {audit} from '../dist/audit.mjs';
+const cfg=(data,files)=>({...files,'design-system.audit.json':JSON.stringify(data)});const check=(f,id)=>audit(f,{scope:'complete'}).results.find(x=>x.id===id);const st=(f,id)=>check(f,id).status;
+const t=src=>({'case.test.ts':src});
+test('V1 handles multiline nested expect',()=>assert.equal(st(t('it("case",()=>expect(\n apply(\n input\n )\n ).toEqual(\n expected\n ))'),'V1'),'pass'));
+test('V1 handles promise modifiers and plain assert',()=>{for(const s of ['test("x",async()=>await expect(x).resolves.toBe(2))','test("x",async()=>await expect(x).rejects.not.toBe(2))','test("x",()=>assert(x))'])assert.equal(st(t(s),'V1'),'pass')});
+test('V1 regex literals and empty test remain non-evidence',()=>{for(const s of ['test("x",()=>{})','const x = /test(x) assert(y)/;'])assert.equal(st(t(s),'V1'),'gap')});
+const guard={id:'R-01',intent:'constraint',mechanism:'rule',load:'always',source:'rules.md',owner:'Design'};const context=entry=>cfg({contextDelivery:{agentEntry:'AGENTS.md',routes:[guard]}},{'AGENTS.md':entry,'rules.md':'R-01: never hardcode colors.'});
+test('C4 positive load with separate negative constraint',()=>assert.equal(st(context('Read rules.md and never hardcode colors.'),'C4'),'pass'));
+test('C4 relative path and linked relative path',()=>{for(const x of ['Read ./rules.md.','Read [rules](./rules.md).'])assert.equal(st(context(x),'C4'),'pass')});
+test('C4 unnecessary or expressly excluded loading is not positive',()=>{for(const x of ['No need to read rules.md','Never read rules.md','<!-- Read rules.md -->'])assert.equal(st(context(x),'C4'),'gap')});
+test('C4 unclear link, optional instructions and contradiction remain unknown',()=>{for(const x of ['See [rules](./rules.md).','You may read rules.md.','Read rules.md. Never read rules.md.']){const r=check(context(x),'C4');assert.equal(r.status,'unknown');assert.match(r.detail,/needs human review/)}});
+const doc='# Button\n## Usage\nUse for meaningful actions.\n## API\nNo props.\n## States\nDisabled and active.\n## Accessibility\nMaintain accessible name.\n## Examples\n<Button>Save</Button>';
+test('D5 accepts explicit no props, not blank or filler',()=>{const contract=spec=>cfg({componentContracts:[{component:'Button.jsx',spec:'button.md'}]},{'Button.jsx':'export function Button(){}','button.md':spec});assert.equal(st(contract(doc),'D5'),'pass');assert.equal(st(contract(doc.replace('No props.','x')),'D5'),'gap')});
+const trace=src=>cfg({rules:[{id:'R-01',scope:'product',source:'rules.md',owner:'Design'}],verification:[{ruleId:'R-01',test:'case.test.ts',command:'test'}]},{'rules.md':'R-01: Apply commits the draft.','case.test.ts':src});
+test('V3 tautological assertion is unknown not proven coverage',()=>{const r=check(trace('test("R-01",()=>expect(true).toBe(true))'),'V3');assert.equal(r.status,'unknown');assert.match(r.detail,/needs human review/);assert.match(r.detail,/actual rule coverage/);});
+test('V3 nontrivial matching assertion is static traceability ONLY',()=>{const r=check(trace('test("R-01",()=>expect(apply(draft)).toBe(committed))'),'V3');assert.equal(r.status,'pass');assert.match(r.detail,/coverage and test execution are unverified/);});

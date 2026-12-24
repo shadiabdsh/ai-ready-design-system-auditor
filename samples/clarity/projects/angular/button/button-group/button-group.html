@@ -1,0 +1,38 @@
+<!--
+  ~ Copyright (c) 2016-2026 Broadcom. All Rights Reserved.
+  ~ The term "Broadcom" refers to Broadcom Inc. and/or its subsidiaries.
+  ~ This software is released under MIT license.
+  ~ The full license information can be found in LICENSE in the root directory of this project.
+  -->
+
+@for (inlineButton of inlineButtons; track inlineButton) {
+<ng-template [ngTemplateOutlet]="inlineButton.templateRef"></ng-template>
+} @if (menuButtons.length > 0) {
+<div class="btn-group-overflow open" [ngClass]="menuPosition">
+  <button
+    #menuToggle
+    class="btn dropdown-toggle"
+    clrPopoverOrigin
+    clrPopoverOpenCloseButton
+    (keydown.arrowup)="openMenu($event, InitialFocus.LAST_ITEM)"
+    (keydown.arrowdown)="openMenu($event, InitialFocus.FIRST_ITEM)"
+    [attr.aria-controls]="popoverId"
+    [attr.aria-expanded]="open"
+    [attr.aria-label]="clrToggleButtonAriaLabel"
+  >
+    <clr-icon shape="ellipsis-horizontal" [attr.title]="commonStrings.keys.more"></clr-icon>
+  </button>
+  <div
+    #menu
+    role="menu"
+    class="dropdown-menu clr-button-group-menu"
+    [id]="popoverId"
+    [attr.aria-hidden]="!open"
+    *clrPopoverContent="open; at menuPosition; type: popoverType; outsideClickToClose: true; scrollToClose: true"
+  >
+    @for (menuButton of menuButtons; track menuButton) {
+    <ng-template [ngTemplateOutlet]="menuButton.templateRef"></ng-template>
+    }
+  </div>
+</div>
+}

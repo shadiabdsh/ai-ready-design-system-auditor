@@ -1,0 +1,458 @@
+{
+  "repository": "https://github.com/vmware-clarity/ng-clarity",
+  "commit": "a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a",
+  "scope": "Preselected Button and Input components, stories, core tokens, AI guidance, public Figma token config, root README and license/notice; partial source snapshot; no custom manifest; no source modifications.",
+  "selected": 75,
+  "files": [
+    {
+      "path": ".storybook/stories/components/button/button-group.stories.ts",
+      "sha256": "9611caf0bd73aa0d6edd63321629cf2db73b7ab892c1cc5549566c396df057d1",
+      "git_blob": "259afe7a81e381bc856f40d99fbeba17b5643434",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/button-group.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/button/button-group.storybook.component.ts",
+      "sha256": "6efb59a0bf2cb5458896352209a9af6e62f3fc53d5964087f34d9b96329a90a7",
+      "git_blob": "e0857bcfac9e9f6bad6bd4fccb21c33054ace284",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/button-group.storybook.component.ts"
+    },
+    {
+      "path": ".storybook/stories/components/button/button.stories.ts",
+      "sha256": "8eeda562b0b0ef70c4e7bd8b13f5c85e6d4ab8eb72c24f313b0454d9b4f77334",
+      "git_blob": "6da94e9872096765f4f17c3c646e24752ca9f0bc",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/button.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/button/button.storybook.component.ts",
+      "sha256": "f14ef8bae256594b4dfd40acd2218dd96c28d0c9780011680187efe021bc7c0a",
+      "git_blob": "1dae3d5c5f01470a38093e8ab6a628f601182038",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/button.storybook.component.ts"
+    },
+    {
+      "path": ".storybook/stories/components/button/buttons-loading.stories.ts",
+      "sha256": "023f8ece7a258a4416ef6263957aee7c138133f8cc76a50c91d10921fff462ea",
+      "git_blob": "67ac6bd592d76aa2a6e15ed6dd8ad384499046e0",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/buttons-loading.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/button/nested-components.stories.ts",
+      "sha256": "2482342a1b3610e069b1fa0d95c4d68420afff31d1dfc078c9b057401c47429b",
+      "git_blob": "18521d14238fb440c910e33ffa9c2621d4e6c21e",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/button/nested-components.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/column-width.stories.ts",
+      "sha256": "84e9ba8b6c70442f20074483e303b46e9b5199809871eb110fcf3d0e3d9d18f4",
+      "git_blob": "b40e9044aa8ac2d946a7d7d84fad5b350e0ae998",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/column-width.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/column-width.storybook.component.ts",
+      "sha256": "08bafc3d81ddf83d237aa7e5210618769427816cdb943671a276cca2513439ba",
+      "git_blob": "205c242fdc93e59c2788061a04ce18147d2fc4eb",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/column-width.storybook.component.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/group.stories.ts",
+      "sha256": "7aa9a4d359e8db5cd8056887b23566bc5138bab24c0a1654582bb25e7c019fd6",
+      "git_blob": "886a772ce29c49fa2932fb65f03adf43ec6e1b7f",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/group.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/group.storybook.component.ts",
+      "sha256": "b1400400a48a05cb801a07728232a417ce0fef66e73a7658bf051f44218f5697",
+      "git_blob": "5f7e08ae1e09898795fb085925971ad5568041b0",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/group.storybook.component.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/required-mark.stories.ts",
+      "sha256": "89a7bb8b1d5d3e276ca47157da49bfee7ff2192adaf769d060835ab97be7128f",
+      "git_blob": "8891956b09edc9b80e7727c6dc0cdfe4f2255546",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/required-mark.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/states-components.stories.ts",
+      "sha256": "f8fb748c7a96fc99fe74c2270d9bb7e9085b8cd166db45c859c333b2df66a2d0",
+      "git_blob": "b66499c0d9cf78adc64d584f84015b323e0efcf1",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/states-components.stories.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/states-components.storybook.component.ts",
+      "sha256": "d6a8ffdbfb891157e8b4231cdf5eb113aaf5c9bb8064f5a62762c91ec492826e",
+      "git_blob": "50a7d0039d3e15f5bcfb489e224a61c909d69c52",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/states-components.storybook.component.ts"
+    },
+    {
+      "path": ".storybook/stories/components/forms/input/states-styles.stories.ts",
+      "sha256": "5f1e1942c803595298a9899f99c9f9c6eb1f635b0c1c9c046cf1dd56793e12ce",
+      "git_blob": "7ca03f453c3afa328f4e6701e23c748ee5bd2887",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/.storybook/stories/components/forms/input/states-styles.stories.ts"
+    },
+    {
+      "path": "Clarity_NOTICE.txt",
+      "sha256": "51c8e953811736d83dde6f4f830a5bd02997fc1f8240f1c55e03660d95c4548f",
+      "git_blob": "fe4ee93fabe35732d69bf6375d178b8e76f70ebf",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/Clarity_NOTICE.txt"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "21213d87a09249c697b5344cbfb00f709eff12b2667d9d21ec52937c7481062f",
+      "git_blob": "41f3a16e704706e7d3ac832d6c64a1b9c5c5b469",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/LICENSE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "c6cad831e16d8648b7764459c2ec76f193ac2fe38938fd91e929a976ee6fafd2",
+      "git_blob": "d0aee1490666af57c486e47ee9995f49f1a02e0c",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/README.md"
+    },
+    {
+      "path": "figma/figma-tokens.config.json",
+      "sha256": "eba424456044d54fec07147a95ffc9e493b8766abcbc1f1e082617415d9cb7c7",
+      "git_blob": "3d29ed17b0dec4846b7d5e2887c1f810dc9c2cc9",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/figma/figma-tokens.config.json"
+    },
+    {
+      "path": "projects/angular/ai/AGENTS.md",
+      "sha256": "7ee692ae4b08d4b0611a0b9b1e4ac76780bdfba126e7dfa5b9a544ef58d11e7b",
+      "git_blob": "19c62bcfa23a2670269c5b972f0cb7ff63c84dca",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/ai/AGENTS.md"
+    },
+    {
+      "path": "projects/angular/ai/SKILL.md",
+      "sha256": "fe68fee652d3cfeafc074fb4380c8cf353e5e64b4642bf61a891de06c38df5bd",
+      "git_blob": "f804623b06882f5c65779f4d05abb8e5455a58ff",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/ai/SKILL.md"
+    },
+    {
+      "path": "projects/angular/button/GUIDE.md",
+      "sha256": "8fb3d5a8c102ed3f5e100997aa6f693b1110a416907dada351d6befe28c044f3",
+      "git_blob": "3570093fa4bf4851abd8ef36c125e788856af3b9",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/GUIDE.md"
+    },
+    {
+      "path": "projects/angular/button/STYLES.md",
+      "sha256": "39e2476e40273ac3856a5cfdc69981e241641cca97f67cf39f0d4d9b7372abab",
+      "git_blob": "6240333162abb95112cc4cec63941f9063f72c86",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/STYLES.md"
+    },
+    {
+      "path": "projects/angular/button/_buttons.clarity.scss",
+      "sha256": "5566899507fe2cfbf72e010be625ce47e096ac544e35511432433d3007e5d3ea",
+      "git_blob": "bca35903940124352446e4430b3e5aad4c2c5467",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_buttons.clarity.scss"
+    },
+    {
+      "path": "projects/angular/button/_mixins.buttons.scss",
+      "sha256": "a6b78cc61012cecb600f23a78a462c59bf2263393a1d7e647bfe01cf7845e50f",
+      "git_blob": "743fa1ca719e0c0d7b90254cd27f2da737fac90c",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_mixins.buttons.scss"
+    },
+    {
+      "path": "projects/angular/button/_properties.buttons.scss",
+      "sha256": "b6e2a9b3972d521b3c6510cbaf728c7f92a9a8f5cce122ad3246aa9cdd6f5ec1",
+      "git_blob": "76ef05ee19e27fc1e8a08a4ef2d5ffe9ebca61cb",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_properties.buttons.scss"
+    },
+    {
+      "path": "projects/angular/button/_properties.toggles.scss",
+      "sha256": "3690e9a0841dc9af781644247ef41679d1ce700d1d3a3f64560ed52eb005484d",
+      "git_blob": "f302cae120fdb19a26987669378eafb621c01d35",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_properties.toggles.scss"
+    },
+    {
+      "path": "projects/angular/button/_variables.buttons.scss",
+      "sha256": "289f24e688199225a12ff97948a7e31c48d4fac19955221c2ab0b98ebc07339d",
+      "git_blob": "44049816965395d587a168fb2c55834c8efce659",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_variables.buttons.scss"
+    },
+    {
+      "path": "projects/angular/button/_variables.toggles.scss",
+      "sha256": "f2dcf06c4de18f28a63e584ca0d43cd0babf26db28a70696c2eefc6a7a740218",
+      "git_blob": "6dd1e4a13fef28c204d100e5b2482fc6f0dd5512",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/_variables.toggles.scss"
+    },
+    {
+      "path": "projects/angular/button/button-group/GUIDE.md",
+      "sha256": "2936676fad1bcfc11710469c198c9a807939f0cd48056e6743e1782c591b3314",
+      "git_blob": "c2bf41751ca9a0c39b8deaeb59a19f0539e7b9de",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/GUIDE.md"
+    },
+    {
+      "path": "projects/angular/button/button-group/STYLES.md",
+      "sha256": "24658e4b1e9c05c36ab77cc9cde487fa8b00a73fa7dbfcb5b83ce9dbd42d01da",
+      "git_blob": "690b5288e1a8a64cae3fca91603dabcd15738a9c",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/STYLES.md"
+    },
+    {
+      "path": "projects/angular/button/button-group/_button-group.clarity.scss",
+      "sha256": "9691970a9858617fa824b4d9dbe3a3134a50ae723d8f64230f04ee95727d124e",
+      "git_blob": "6f9165bba0c0e615a3c79da163423e174a27f315",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/_button-group.clarity.scss"
+    },
+    {
+      "path": "projects/angular/button/button-group/button-group.html",
+      "sha256": "259798e6343da3358ac3115e6c942164437360d4a91f4aa081d27b4a95fb3dbe",
+      "git_blob": "4a7be1202fb62a6d090e321fd2654c22aec51095",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button-group.html"
+    },
+    {
+      "path": "projects/angular/button/button-group/button-group.module.ts",
+      "sha256": "838ca131e17093515de1ae82805cdf74aad69a68c83d9fad6b61dc5e5327500c",
+      "git_blob": "1cadb3e4ec72a62514a4e5b1b0e8338519e7ce8a",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button-group.module.ts"
+    },
+    {
+      "path": "projects/angular/button/button-group/button-group.spec.ts",
+      "sha256": "6d830b5460ab0f14a86f2d5f0e33963ee54bb407fb1a0052f957e8678b793573",
+      "git_blob": "5ceab860bee2ee00a38e92d8eb0132396ac038f3",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button-group.spec.ts"
+    },
+    {
+      "path": "projects/angular/button/button-group/button-group.ts",
+      "sha256": "8e19f47f3950eddf518c269ad2a4ccf19c8e70af0a53ca7478f6df21610c7759",
+      "git_blob": "2987d6780171c08181172250984f72da82ce26ff",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button-group.ts"
+    },
+    {
+      "path": "projects/angular/button/button-group/button.spec.ts",
+      "sha256": "b17fc2870b2673abfe266f4240c40c4a2acc55c8a6d4c791fcbedcb21a2501ae",
+      "git_blob": "a1f9599fa10e76ad6f7b93ee09c7a44bf5fd49d7",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button.spec.ts"
+    },
+    {
+      "path": "projects/angular/button/button-group/button.ts",
+      "sha256": "4ac9bbcdc3d06a3f15e180be402f094bc7f165e3bd61c7c6fb8b1bc2256a05ec",
+      "git_blob": "d8ed8460e356c5d06277861421b3c4e6ed2901ac",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/button.ts"
+    },
+    {
+      "path": "projects/angular/button/button-group/index.ts",
+      "sha256": "fa3741425a6c7041a8f9238b0b1194634e342a544991d6a23b603dacdec18583",
+      "git_blob": "0f76783e7df4950f152660b47a2bccac86443916",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-group/index.ts"
+    },
+    {
+      "path": "projects/angular/button/button-loading/index.ts",
+      "sha256": "70274d7117ef93f2c3c47901e8e7fc4b90c739fbf07bf35fee79d8cd4489a37e",
+      "git_blob": "eaacb6f7ffdd4822976d9829983511e59a464790",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-loading/index.ts"
+    },
+    {
+      "path": "projects/angular/button/button-loading/loading-button.module.ts",
+      "sha256": "48136149dac6d3d179d5478b1afec31661a2b4405d38f8f255d263db7039b2a8",
+      "git_blob": "b0aadec02f7eb7d7b91b8c7a775e1899774fe646",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-loading/loading-button.module.ts"
+    },
+    {
+      "path": "projects/angular/button/button-loading/loading-button.spec.ts",
+      "sha256": "b08ee867004bfd0b6881e40bb81b131bd307a6b2faef15915cdb0f274ce66719",
+      "git_blob": "6116725977294b6c7ce02db12b1d06b0054b7a5f",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-loading/loading-button.spec.ts"
+    },
+    {
+      "path": "projects/angular/button/button-loading/loading-button.ts",
+      "sha256": "90de4f7cd2bd9a9acff6a247d1fcf37b1bc72fb52e2e1553dc5cc02984da3775",
+      "git_blob": "72e11df574b3cbabd2a5e5ca1706f27569e89f0b",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-loading/loading-button.ts"
+    },
+    {
+      "path": "projects/angular/button/button-zoneless.spec.ts",
+      "sha256": "be52eed95200bf69c6d6563769cba0d6490f9c884769a4862e8e91dadcff7e7e",
+      "git_blob": "635b7b14ca0947d3197feb9708bc2691fce8de77",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button-zoneless.spec.ts"
+    },
+    {
+      "path": "projects/angular/button/button.api.md",
+      "sha256": "f0165e3cf1f31f75c4f9de6c778579e996de4f58c0c5f85b866e9521d2ed8d74",
+      "git_blob": "b3fa4dc0f76fc5d70fec9acaf5d813aa19e3a8d3",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button.api.md"
+    },
+    {
+      "path": "projects/angular/button/button.module.ts",
+      "sha256": "3f553b49173cfe5718c2e7b7818be565566790a6530d59ad45fe87d6ded8ac36",
+      "git_blob": "a5f9f94675792e8a82d315b30f6e30e7f7ddda37",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/button.module.ts"
+    },
+    {
+      "path": "projects/angular/button/index.ts",
+      "sha256": "7adacb405ca5c354087f602eb78cdbbbee2af7bd0277ee030f8aca4f43768c8b",
+      "git_blob": "0f59236477c441f25644fa62b1c10f3c717546d9",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/index.ts"
+    },
+    {
+      "path": "projects/angular/button/ng-package.json",
+      "sha256": "9028e043ff6dee7cc95e9b91f854acf4afc57fca6b961918f79f83595e6a1af2",
+      "git_blob": "1dc0b0bd36e7ce3dae2ff2bcf04cdbf2676835b3",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/ng-package.json"
+    },
+    {
+      "path": "projects/angular/button/providers/button-group-focus-handler.service.ts",
+      "sha256": "2718723c5d1d3ff421ce7607e33ab3265690659085a5ab95100f308b815c29a6",
+      "git_blob": "7fe5c88a34faa2de45d8f58c9dfe2b0911e10f30",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/providers/button-group-focus-handler.service.ts"
+    },
+    {
+      "path": "projects/angular/button/providers/button-group-focus-handler.spec.ts",
+      "sha256": "98c47190b2deaf13b77a009a705763c735c28429a4e181b205fb7a792bd04567",
+      "git_blob": "eb195920071ffa9713e41adbc190fc23043a5962",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/providers/button-group-focus-handler.spec.ts"
+    },
+    {
+      "path": "projects/angular/button/providers/button-group-focus.enum.ts",
+      "sha256": "40f7c2f38a0202ef1d86d30e7433a0022f2927107171a9edb0908ddf9c0b954a",
+      "git_blob": "e1bb308372bb6bf9da0eb64713d92c378badc04e",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/button/providers/button-group-focus.enum.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/STYLES.md",
+      "sha256": "68d6953941aa3c3b9bc3e428c871cdb006317a36f46a2682bafdf1a1f2853323",
+      "git_blob": "0e5629e8e785aa35c47d46caf92528d2a2dc6d76",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/STYLES.md"
+    },
+    {
+      "path": "projects/angular/forms/input/index.ts",
+      "sha256": "2cfbb063ada48fdd74e7c5f4f13ed6acc8563a67c88037220e7fd885adc2195a",
+      "git_blob": "7e4cbf9ea408aa6e3054d559d60f9a8247832fcf",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/index.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/input-container.spec.ts",
+      "sha256": "b7f645371fa1f31bff6810bc2f00059db7e0e6f887e8523ab7923058f3da0aa1",
+      "git_blob": "ce845499ffc71cc77f45444e82cee579af8970e1",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/input-container.spec.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/input-container.ts",
+      "sha256": "85c7c1aa843ffc2c5e5fcc38780290dc936cc6fd9c732d1fc25ab82fcb2353b5",
+      "git_blob": "5d04c5be8d79ac6244be6e259254e6df7f37aab4",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/input-container.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/input.module.ts",
+      "sha256": "273f4bb38b5100190a8b993f3f4053f6acb7f427c6b2427bcebad8a066f5a7c9",
+      "git_blob": "1391aa275461ca3b124b44e4c80294c5f192ef7d",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/input.module.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/input.spec.ts",
+      "sha256": "36f31ce0742ba6a9d3175889aabc3e46ecad2f68f0d3c18633a75dff637f46e5",
+      "git_blob": "94f98fc20ad5f14be2b73c7c71933c01ce42f30a",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/input.spec.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/input.ts",
+      "sha256": "98e753ac7069031168afcdbf2f7f3f513c2ae53f53f887d9e640d49fc1a6f5be",
+      "git_blob": "97ff01f98c1a23f6088f0fc83885cca2b272ff6b",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/input.ts"
+    },
+    {
+      "path": "projects/angular/forms/input/ng-package.json",
+      "sha256": "9028e043ff6dee7cc95e9b91f854acf4afc57fca6b961918f79f83595e6a1af2",
+      "git_blob": "1dc0b0bd36e7ce3dae2ff2bcf04cdbf2676835b3",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/forms/input/ng-package.json"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-interaction.scss",
+      "sha256": "dac9577473fbd9c2e2ec6fe89a786d8b156ed6ef4315f18d7b36369d659a67f8",
+      "git_blob": "8b1dcdec1106b42f1e6aeee937ad4469f23a9745",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-interaction.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-object-background.scss",
+      "sha256": "9a2402493ffd95bcf25978a15b20503bd7bf14c494b31351bd03b5f49d39964d",
+      "git_blob": "4de4f5c92d6aa22d8d7d4de567905ae505d8ff6b",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-object-background.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-object-border.scss",
+      "sha256": "f9cc4bea6b0b2c0d3524382a09e13f2d4bb6a5c15783afd9538afed623874e38",
+      "git_blob": "d5432f6d57b7162a4d1de1f5f80e22dddbccbec4",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-object-border.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-object-container.scss",
+      "sha256": "9c7a3475e19517a63339801b38a2816267d0a78862942590341f325b925551df",
+      "git_blob": "e032aadf0fca56974bd601f6739f8c2c18458544",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-object-container.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-object-opacity.scss",
+      "sha256": "e531c71206ed66ca8224f511b04a1b7e34f51ba884b2f3c0c63961f930c03c7f",
+      "git_blob": "484f28068b17ecd3691aad1f02ad9732e6c67d79",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-object-opacity.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-object-shadow.scss",
+      "sha256": "82f167f6ce23f5ac0d5abfe3cd74ea2c0c81ed8b66137e0b6b65a2e6c8e23d2f",
+      "git_blob": "8deaeea771557fa965fb869501f2f5aa86f4ff32",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-object-shadow.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-primary.scss",
+      "sha256": "50230385ae5eb3d8b89a6717c4a8f9348eb0d3aeb99fb28646c979a0db2bf680",
+      "git_blob": "3d4e603b9e955414ef45d66f483c02665cd088ef",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-primary.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-status.scss",
+      "sha256": "c26c79ec40a219ff6bd1cebd1e819023bb67adf6e0909f5300fed094d1b0feb4",
+      "git_blob": "5257377a2fcaeb56dee451c651de04ed0a61aed0",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-status.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-typography.scss",
+      "sha256": "38ad6e00935354a940e33d2b9160dd95351bda481909bda8adf841e1af6084da",
+      "git_blob": "540a8f7fa4255bdb162447c8f45f0078f4fe7e02",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-typography.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-utility.scss",
+      "sha256": "abb7ea9b1aa0be811e189800df67c90f9607c9fa8f846ecc8d3feb5ee47e737b",
+      "git_blob": "cd1558d00a329173072647b90c35858f6dbd2bdc",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-utility.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_alias-viz-colors.scss",
+      "sha256": "93252047ddbd1e10eb8f5a7cc171452832a5aaae999a8f33b447aefc6b7fb5fc",
+      "git_blob": "1ea98ef0b876dd67399d25d9d26ca08616cf538a",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_alias-viz-colors.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_global-animation.scss",
+      "sha256": "ac97d96432b76ba79e48db7dff51d559c373d2efe942c6a163b827175de30f35",
+      "git_blob": "71fda834a5006a395cdc21123ef9e7320436b157",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_global-animation.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_global-colors.scss",
+      "sha256": "42866ee0fc89a9aa2c2d55295de567a25daa99acfc4b833983d693f05e3a60c0",
+      "git_blob": "e29360e8c54bf1ffc2bbaf076cf0f6bc2f5242f7",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_global-colors.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_global-space.scss",
+      "sha256": "72d5053815e3b662614b448845cb9e7aa5494123901ac45afb02af4c5519ca86",
+      "git_blob": "5ac29f9fb4bb20d7c7b8e18084298f26e9f1b936",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_global-space.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_internal-scale.scss",
+      "sha256": "f579bac1ee16621a867949020c35730a348bda92cbb97342cfdf929f860c7e72",
+      "git_blob": "ec722d5dd96c597c4f4a94ca91414559141b284f",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_internal-scale.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_properties.tokens.scss",
+      "sha256": "8c26ecfc13dfeb8a7a6ee2854439e9c16ffa6efa081d5311e6abee6019071efa",
+      "git_blob": "d4d4b0ade0280d726804df95fa33a190cf112003",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_properties.tokens.scss"
+    },
+    {
+      "path": "projects/angular/styles/core/tokens/_variables.tokens.scss",
+      "sha256": "02d062bb4ed3fa7437a4d827e48dfb6b14c9b006e0a6eb20ccb1211bb0f651e2",
+      "git_blob": "1db1e57c83bd039782becc0b4c16861fb8b33268",
+      "url": "https://raw.githubusercontent.com/vmware-clarity/ng-clarity/a4f4f48f4cdf0e95a1761620cabac8dc5e72f87a/projects/angular/styles/core/tokens/_variables.tokens.scss"
+    }
+  ]
+}

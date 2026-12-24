@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "mappings": [
+    {
+      "designId": "fictional:FilterPanel",
+      "code": "components/FilterPanel.jsx",
+      "story": "components/FilterPanel.stories.js"
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "React",
+      "entry": "components/FilterPanel.jsx"
+    }
+  ],
+  "rules": [
+    {
+      "id": "FILTER-01",
+      "scope": "fictional-admin",
+      "owner": "Product Design",
+      "source": "docs/filter-rules.md"
+    }
+  ],
+  "exceptions": [],
+  "deprecations": [],
+  "exceptionsReviewed": true,
+  "escalation": {
+    "onMissingRule": "stop-and-review",
+    "owner": "Design System Lead",
+    "source": "docs/filter-panel.md"
+  },
+  "verification": [
+    {
+      "ruleId": "FILTER-01",
+      "test": "tests/filter-state.test.mjs",
+      "command": "node --test tests/filter-state.test.mjs"
+    }
+  ],
+  "componentContracts": [
+    {
+      "component": "components/FilterPanel.jsx",
+      "spec": "docs/filter-panel.md"
+    }
+  ],
+  "tokenPolicy": {
+    "files": [
+      "components/filter-panel.css"
+    ],
+    "properties": [
+      "padding",
+      "color"
+    ],
+    "approvedTokens": [
+      "--space-component-medium",
+      "--color-action-primary"
+    ],
+    "allowedLiterals": [
+      "0"
+    ]
+  },
+  "contextDelivery": {
+    "agentEntry": "AGENTS.md",
+    "routes": [
+      {
+        "id": "FILTER-01",
+        "intent": "constraint",
+        "mechanism": "rule",
+        "load": "always",
+        "owner": "Product Design",
+        "source": "docs/filter-rules.md"
+      },
+      {
+        "id": "FILTER-SPEC",
+        "intent": "guideline",
+        "mechanism": "doc",
+        "load": "on-demand",
+        "trigger": "When implementing FilterPanel",
+        "owner": "Design System Lead",
+        "source": "docs/filter-panel.md"
+      }
+    ]
+  }
+}
